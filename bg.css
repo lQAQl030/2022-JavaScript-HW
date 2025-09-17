@@ -1,0 +1,135 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#title {
+    position: fixed;
+    font-size: 90px;
+    line-height: 1em;
+    text-shadow: #FC0 1px 0 10px;
+    top: 150px;
+    left: 240px;
+    width: 256px;
+    height: 320px;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.btn {
+    background-image: url('./img/Button.png');
+    font-size: 30px;
+    text-shadow: rgb(255, 255, 255) 1px 0 10px;
+    width: 256px;
+    height: 64px;
+    transition: 0.25s;
+    transform: scale(100%);
+}
+
+.btn:hover {
+    transition: 0.25s;
+    transform: scale(120%);
+}
+
+.up {
+    position: fixed;
+    top: 136px;
+    left: 584px;
+}
+
+.mid {
+    position: fixed;
+    top: 264px;
+    left: 584px;
+}
+
+.down {
+    position: fixed;
+    top: 392px;
+    left: 584px;
+}
+
+.homebtn {
+    display: none;
+    background-image: url('./img/homebtn.png');
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 128px;
+    height: 64px;
+}
+
+#readme {
+    display: none;
+}
+
+#description {
+    position: fixed;
+    font-size: 24px;
+    text-shadow: #FC0 1px 0 10px;
+    top: 140px;
+    left: 212px;
+    width: 240px;
+    height: 320px;
+}
+
+.keys {
+    background-image: url('./img/Button.png');
+    font-size: 25px;
+    text-shadow: #FC0 1px 0 10px;
+    text-align: center;
+    border: 10px;
+    width: 256px;
+    height: 64px;
+}
+
+#scoreBoard {
+    background-image: url('./img/homebtn.png');
+    position: fixed;
+    text-shadow: #FC0 1px 0 10px;
+    text-align: center;
+    font-size: 20px;
+    top: 10px;
+    left: 850px;
+    width: 178px;
+    height: 60px;
+}
+
+#pages{
+    position: fixed;
+    color: black;
+    top: 425px;
+    left: 300px;
+}
+
+.arrow {
+    position: fixed;
+    background: none;
+    border: none;
+    font-size: 40px;
+    width: 64px;
+    height: 64px;
+}
+
+.right {
+    top: 400px;
+    left: 400px;
+}
+
+.right:hover {
+    transform: scale(120%);
+}
+
+.left {
+    display: none;
+    top: 406px;
+    left: 194px;
+    transform: rotate(180deg);
+}
+
+.left:hover {
+    transform: scale(120%) rotate(180deg);
+}

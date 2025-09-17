@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<head>
+    <!-- basic setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./img/crown.ico">
+    <title>For the King</title>
+
+    <!-- set css -->
+    <link rel="stylesheet" type="text/css" href="bg.css">
+
+    <!-- set library -->
+    <script src=http://code.jquery.com/jquery-3.6.0.min.js></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"
+        integrity="sha512-f8mwTB+Bs8a5c46DEm7HQLcJuHMBaH/UFlcgyetMqqkvTcYg4g5VXsYR71b3qC82lZytjNYvBj2pf0VekA9/FQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- set font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- gameboard -->
+    <canvas></canvas>
+    <!-- include JS that game need -->
+    <script src="js/utils.js"></script>
+    <script src="js/classes/CollisionBlock.js"></script>
+    <script src="js/data/collisions.js"></script>
+    <script src="js/classes/Sprite.js"></script>
+    <script src="js/classes/Player.js"></script>
+    <script src="js/classes/Enemy.js"></script>
+    <script src="js/eventListener.js"></script>
+    <script src="js/data/animations.js"></script>
+    <script src="js/data/levels.js"></script>
+    <script src="js/data/description.js"></script>
+    <script src="js/index.js"></script>
+
+    <!-- menu UI -->
+    <div id="menu">
+        <div id="title">𝔉𝔬𝔯 𝔱𝔥𝔢 𝔎𝔦𝔫𝔤</div>
+        <div class="btn-list">
+            <button class="btn up" onclick="Start()">
+                <div>𝕾𝖙𝖆𝖗𝖙</div>
+            </button>
+            <button class="btn mid" onclick="Ctrl()">
+                <div>𝕮𝖔𝖓𝖙𝖗𝖔𝖑𝖘</div>
+            </button>
+            <button class="btn down" onclick="window.close()">
+                <div>𝕰𝖝𝖎𝖙</div>
+            </button>
+        </div>
+    </div>
+
+    <!-- description UI -->
+    <div id="readme">
+        <div id="description"></div>
+        <button class="arrow right" onclick="Next()">➭</button>
+        <div id="pages"></div>
+        <button class="arrow left" onclick="Prev()">➮</button>
+        <div class="keys up">A/D: Move Left/Right</div>
+        <div class="keys mid">W: Jump/Enter the Door</div>
+        <div class="keys down">J: Attack</div>
+    </div>
+
+    <!-- home button -->
+    <button class="homebtn btn" onclick="Home()">𝕳𝖔𝖒𝖊</button>
+
+    <!-- scoreboard -->
+    <div id="scoreBoard">
+        <div id="hscore">High Score: 0</div>
+        <div id="score">Current Score: 0</div>
+    </div>
+</body>
